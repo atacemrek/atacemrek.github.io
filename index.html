@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <meta name="description"
-        content="Ata Çemrek — Software Engineer focused on backend development, AI and cybersecurity.">
+        content="Ata Çemrek — SOC analyst and software engineer. Blue-team security research, backend development and AI.">
 
-  <title>Ata Çemrek — Software Engineer</title>
+  <title>Ata Çemrek — Security &amp; Software Engineer</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,7 +33,9 @@
 
     <div class="nav-links">
       <a href="#about">About</a>
+      <a href="#security">Security</a>
       <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </div>
@@ -61,24 +63,24 @@
 
       <p class="eyebrow">
         <span class="dot"></span>
-        Software Engineer
+        Security &amp; Software Engineer
       </p>
 
       <h1>
-        Building software<br>
-        <span>that works.</span>
+        Breaking down attacks,<br>
+        <span>building what stops them.</span>
       </h1>
 
       <p class="hero-text">
-        I'm Ata Çemrek, a software engineer focused on backend development,
-        AI and cybersecurity. I build practical systems with clean
-        architecture and a security-first mindset.
+        I'm Ata Çemrek. I spent a year in a SOC working alerts end to end —
+        SIEM, EDR, phishing analysis, ATT&amp;CK mapping — and three years
+        building production systems. I write about what I find along the way.
       </p>
 
       <div class="hero-actions">
 
-        <a href="#projects" class="button primary">
-          View my work ↓
+        <a href="#research" class="button primary">
+          Read my research ↓
         </a>
 
         <a
@@ -108,7 +110,7 @@
 
         <p>
           <b class="purple">const</b>
-          developer = {
+          analyst = {
         </p>
 
         <p class="indent">
@@ -119,15 +121,15 @@
         <p class="indent">
           <span class="key">focus</span>:
           [
-          <span class="green">"Backend"</span>,
-          <span class="green">"AI"</span>,
-          <span class="green">"Security"</span>
+          <span class="green">"Blue team"</span>,
+          <span class="green">"Research"</span>,
+          <span class="green">"Backend"</span>
           ],
         </p>
 
         <p class="indent">
-          <span class="key">stack</span>:
-          <span class="green">"TypeScript + Python"</span>,
+          <span class="key">tooling</span>:
+          <span class="green">"Splunk + Python"</span>,
         </p>
 
         <p class="indent">
@@ -161,13 +163,15 @@
       <div>
 
         <p class="lead">
-          Software engineering, AI and security are where I do my best work.
+          Security research, engineering and the writing that connects them.
         </p>
 
         <p>
-          I enjoy turning ambiguous problems into reliable products —
-          from REST APIs and databases to AI-powered services and
-          security tooling.
+          I started in a SOC, where the part I kept enjoying was not closing the
+          ticket but writing it — reconstructing what actually happened behind an
+          alert and explaining it clearly enough that the next analyst could act
+          on it. I build systems too, which means I tend to understand attacks
+          from the inside rather than only from a console.
         </p>
 
       </div>
@@ -176,17 +180,81 @@
 
         <div>
           <span>Focus</span>
-          <strong>Backend / AI / Security</strong>
+          <strong>Blue team / Research / Backend</strong>
         </div>
 
         <div>
           <span>Primary stack</span>
-          <strong>TypeScript · Python</strong>
+          <strong>Python · TypeScript</strong>
         </div>
 
         <div>
           <span>Approach</span>
-          <strong>Build · Secure · Iterate</strong>
+          <strong>Investigate · Explain · Build</strong>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SECURITY -->
+
+  <section id="security" class="section container reveal">
+
+    <div class="section-heading">
+      <span>02</span>
+      <h2>Security</h2>
+    </div>
+
+    <div class="about-grid">
+
+      <div>
+
+        <p class="lead">
+          A year inside a SOC, working alerts from trigger to conclusion.
+        </p>
+
+        <p>
+          I triaged incoming alerts in Splunk and IBM QRadar, correlating
+          firewall, VPN and endpoint logs to establish what an alert actually
+          represented rather than what it claimed. I ran endpoint investigations
+          in CrowdStrike and SentinelOne, took phishing campaigns apart from
+          header to infrastructure, and mapped observed behaviour to MITRE
+          ATT&amp;CK. Where alerts kept repeating, I traced the pattern, proposed
+          a detection change and measured the volume before and after.
+        </p>
+
+        <p>
+          I'm currently researching OT/ICS security — the Purdue model,
+          IEC 62443, and industrial protocols such as Modbus and PROFINET, which
+          were designed before authentication was considered a requirement.
+        </p>
+
+      </div>
+
+      <div class="facts">
+
+        <div>
+          <span>SIEM</span>
+          <strong>Splunk · IBM QRadar</strong>
+        </div>
+
+        <div>
+          <span>EDR / XDR</span>
+          <strong>CrowdStrike · SentinelOne</strong>
+        </div>
+
+        <div>
+          <span>Practice</span>
+          <strong>Triage · Phishing analysis · ATT&amp;CK mapping</strong>
+        </div>
+
+        <div>
+          <span>Certification</span>
+          <strong>CompTIA Security+</strong>
         </div>
 
       </div>
@@ -201,7 +269,7 @@
   <section id="projects" class="section container reveal">
 
     <div class="section-heading">
-      <span>02</span>
+      <span>03</span>
       <h2>Selected projects</h2>
     </div>
 
@@ -211,6 +279,56 @@
 
         <div class="project-top">
           <span class="project-number">01</span>
+          <span class="project-type">Production</span>
+        </div>
+
+        <h3>Multi-tenant logistics platform</h3>
+
+        <p>
+          A shipment tracking system in daily production use by a client.
+          Data model, role-based access control, reporting — and the server
+          it runs on, including deployment, TLS and nightly backups.
+        </p>
+
+        <div class="tags">
+          <span>NestJS</span>
+          <span>Next.js</span>
+          <span>PostgreSQL</span>
+          <span>Docker</span>
+          <span>Nginx</span>
+        </div>
+
+      </article>
+
+
+      <article class="project">
+
+        <div class="project-top">
+          <span class="project-number">02</span>
+          <span class="project-type">AI / Vision</span>
+        </div>
+
+        <h3>Optical form recognition</h3>
+
+        <p>
+          A commercial system that reads optical forms from camera images,
+          validated to 95%+ accuracy through systematic testing across
+          different lighting and capture conditions.
+        </p>
+
+        <div class="tags">
+          <span>Python</span>
+          <span>OpenCV</span>
+          <span>TypeScript</span>
+        </div>
+
+      </article>
+
+
+      <article class="project">
+
+        <div class="project-top">
+          <span class="project-number">03</span>
           <span class="project-type">AI / API</span>
         </div>
 
@@ -227,7 +345,49 @@
           <span>MongoDB</span>
           <span>Gemini</span>
           <span>Hugging Face</span>
-          <span>Docker</span>
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- RESEARCH & WRITING -->
+
+  <section id="research" class="section container reveal">
+
+    <div class="section-heading">
+      <span>04</span>
+      <h2>Research &amp; writing</h2>
+    </div>
+
+    <p class="lead">
+      Write-ups from what I'm working through right now.
+    </p>
+
+    <div class="projects-grid">
+
+      <article class="project featured">
+
+        <div class="project-top">
+          <span class="project-number">01</span>
+          <span class="project-type">In progress</span>
+        </div>
+
+        <h3>Anatomy of a phishing case: from alert to ATT&amp;CK</h3>
+
+        <p>
+          How a single phishing alert gets taken apart — headers, payload,
+          sending infrastructure — and how the observed behaviour maps onto
+          MITRE ATT&amp;CK techniques.
+        </p>
+
+        <div class="tags">
+          <span>Phishing</span>
+          <span>MITRE ATT&amp;CK</span>
+          <span>SOC</span>
         </div>
 
       </article>
@@ -237,44 +397,21 @@
 
         <div class="project-top">
           <span class="project-number">02</span>
-          <span class="project-type">AI</span>
+          <span class="project-type">In progress</span>
         </div>
 
-        <h3>AI Assistant</h3>
+        <h3>Why OT networks break IT security assumptions</h3>
 
         <p>
-          An AI assistant integration exploring natural-language
-          workflows and cloud-based language services.
+          Purdue model levels, why protocols like Modbus carry no
+          authentication by design, and what that means for defenders
+          arriving from the IT side.
         </p>
 
         <div class="tags">
-          <span>Node.js</span>
-          <span>GPT</span>
-          <span>Google Cloud</span>
-        </div>
-
-      </article>
-
-
-      <article class="project">
-
-        <div class="project-top">
-          <span class="project-number">03</span>
-          <span class="project-type">Backend</span>
-        </div>
-
-        <h3>REST API Systems</h3>
-
-        <p>
-          Backend services with authentication, sessions,
-          dashboards, database integrations and automated testing.
-        </p>
-
-        <div class="tags">
-          <span>TypeScript</span>
-          <span>NestJS</span>
-          <span>MongoDB</span>
-          <span>PostgreSQL</span>
+          <span>OT / ICS</span>
+          <span>IEC 62443</span>
+          <span>Modbus</span>
         </div>
 
       </article>
@@ -289,11 +426,34 @@
   <section id="experience" class="section container reveal">
 
     <div class="section-heading">
-      <span>03</span>
+      <span>05</span>
       <h2>Experience</h2>
     </div>
 
     <div class="timeline">
+
+      <article>
+
+        <div class="time">2023 — Now</div>
+
+        <div>
+          <h3>Freelance</h3>
+
+          <p class="role">
+            Software Engineer &amp; IT Consultant
+          </p>
+
+          <p>
+            Build and operate a multi-tenant platform in daily production use —
+            NestJS API, Next.js interfaces, PostgreSQL — deployed on Linux with
+            Docker, Nginx and Cloudflare, with nightly automated backups.
+            Integrated the OpenAI API and Google Cloud NLP into production
+            features.
+          </p>
+        </div>
+
+      </article>
+
 
       <article>
 
@@ -337,6 +497,28 @@
 
       </article>
 
+
+      <article>
+
+        <div class="time">2022 — 2023</div>
+
+        <div>
+          <h3>CyberNow Labs</h3>
+
+          <p class="role">
+            SOC Analyst
+          </p>
+
+          <p>
+            Alert triage in Splunk and IBM QRadar, endpoint investigations in
+            CrowdStrike and SentinelOne, phishing analysis mapped to MITRE
+            ATT&amp;CK, and detection tuning measured by alert volume before and
+            after. Every case documented in a ticketing workflow.
+          </p>
+        </div>
+
+      </article>
+
     </div>
 
   </section>
@@ -347,30 +529,35 @@
   <section class="section container reveal">
 
     <div class="section-heading">
-      <span>04</span>
+      <span>06</span>
       <h2>Toolkit</h2>
     </div>
 
     <div class="skills">
 
+      <span>Splunk</span>
+      <span>IBM QRadar</span>
+      <span>CrowdStrike</span>
+      <span>SentinelOne</span>
+      <span>Wireshark</span>
+      <span>MITRE ATT&amp;CK</span>
+      <span>Python</span>
       <span>TypeScript</span>
       <span>Node.js</span>
       <span>NestJS</span>
       <span>React</span>
       <span>Next.js</span>
-      <span>Python</span>
       <span>C#</span>
       <span>.NET MAUI</span>
-      <span>MongoDB</span>
       <span>PostgreSQL</span>
+      <span>MongoDB</span>
       <span>Docker</span>
+      <span>Nginx</span>
+      <span>Linux</span>
+      <span>Cloudflare</span>
+      <span>Git</span>
+      <span>OpenAI API</span>
       <span>Google Cloud</span>
-      <span>Gemini</span>
-      <span>Hugging Face</span>
-      <span>Splunk</span>
-      <span>IBM QRadar</span>
-      <span>Wireshark</span>
-      <span>MITRE ATT&CK</span>
 
     </div>
 
@@ -382,17 +569,17 @@
   <section id="contact" class="contact container reveal">
 
     <p class="eyebrow">
-      05 — Contact
+      07 — Contact
     </p>
 
     <h2>
-      Let's build something<br>
-      <span>useful.</span>
+      Let's talk about<br>
+      <span>security.</span>
     </h2>
 
     <p>
-      I'm interested in software engineering, backend,
-      AI and security opportunities.
+      I'm interested in security research, blue-team and engineering roles —
+      and always happy to talk about a good write-up.
     </p>
 
     <a
@@ -416,7 +603,7 @@
   </span>
 
   <span>
-    Built with HTML, CSS & JavaScript
+    Built with HTML, CSS &amp; JavaScript
   </span>
 
 </footer>
